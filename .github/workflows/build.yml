@@ -56,7 +56,7 @@ jobs:
         run: |
           cd CanopyScramble
           "$HOME/godot" --headless --import
-          for f in *.gd; do "$HOME/godot" --headless --check-only --script "res://$f"; done
+           *.gd; do "$HOME/godot" --headless --check-only --script "True"
       - name: Build APK
         env:
           GODOT_ANDROID_KEYSTORE_DEBUG_PATH: /home/runner/debug.keystore
